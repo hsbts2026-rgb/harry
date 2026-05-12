@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suscripcion Harry</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #f3f4f6, #dbeafe);
+      color: #1f2937;
+    }
+
+    main {
+      width: min(92%, 520px);
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 18px;
+      box-shadow: 0 18px 50px rgba(15, 23, 42, 0.15);
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.9rem;
+      text-align: center;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 24px;
+      text-align: center;
+      color: #4b5563;
+    }
+
+    form {
+      display: grid;
+      gap: 16px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    input,
+    select,
+    button {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 1rem;
+    }
+
+    input:focus,
+    select:focus {
+      outline: 2px solid #60a5fa;
+      border-color: #60a5fa;
+    }
+
+    button {
+      border: none;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Suscribete a Harry</h1>
+    <p>Completa el formulario para recibir noticias y novedades.</p>
+
+    <form action="#" method="post">
+      <label for="nombre">
+        Nombre
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+      </label>
+
+      <label for="apellido">
+        Apellido
+        <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+      </label>
+
+      <label for="correo">
+        Correo electronico
+        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+      </label>
+
+      <label for="telefono">
+        Telefono
+        <input type="tel" id="telefono" name="telefono" placeholder="Tu telefono" required>
+      </label>
+
+      <label for="plan">
+        Tipo de suscripcion
+        <select id="plan" name="plan" required>
+          <option value="">Selecciona una opcion</option>
+          <option value="basica">Basica</option>
+          <option value="premium">Premium</option>
+          <option value="vip">VIP</option>
+        </select>
+      </label>
+
+      <button type="submit">Enviar suscripcion</button>
+    </form>
+  </main>
+</body>
+</html>
